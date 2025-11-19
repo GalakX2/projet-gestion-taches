@@ -1,0 +1,10 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Dossiers d'IDE (VS Code, PHPStorm...)
+.vscode/
+.idea/
+
+# Si Composer utilisé
+vendor/
