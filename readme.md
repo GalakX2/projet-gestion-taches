@@ -1,24 +1,20 @@
-# Gestion de Tâches (
+# Gestionnaire de tâches 
 
-Une application web simple de To-Do List réalisée en **PHP** et **MySQL**.
-L'interface reprend les codes visuels de Facebook (fil d'actualité, cartes blanches, fond gris) pour rendre la gestion des tâches plus agréable.
+Une application web de "To-Do List" moderne développée en **PHP 8** et **MySQL**.  
+L'interface reprend les codes visuels des réseaux sociaux (fil d'actualité, cartes, design épuré) pour rendre la gestion des tâches plus agréable.
 
 ## 📋 Fonctionnalités
 
-- **Ajouter une tâche** : Titre et description (comme un nouveau post).
-- **Lister les tâches** : Affichage antéchronologique (les plus récentes en haut).
-- **Marquer comme terminée** : Action simple qui barre le texte et grise la tâche.
-- **Design Responsive** : Adapté mobile et desktop.
+- **Création de tâches** : Titre et description (comme un post).
+- **Fil d'actualité** : Affichage des tâches de la plus récente à la plus ancienne.
+- **Interaction** : Marquer une tâche comme terminée (elle se grise et se barre).
+- **Responsive** : S'adapte aux mobiles et ordinateurs.
+- **Architecture** : Code propre, sécurisé (PDO, requêtes préparées) et conteneurisé.
 
-## 🛠️ Prérequis
+## 🐳 Installation via Docker
 
-- PHP 8.x
-- MySQL (ou MariaDB)
-- Extension PHP-MySQL
-
-## 🚀 Installation
-
-1. **Cloner le projet**
-   ```bash
-   git clone https://github.com/votre-username/projet-gestion-taches.git
-   cd projet-gestion-taches
+### 1. Installer le projet
+```bash
+git clone git@github.com:VOTRE_PSEUDO/projet-gestion-taches.git
+cd projet-gestion-taches
+docker compose up -d --build
