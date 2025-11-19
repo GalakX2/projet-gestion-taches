@@ -1,0 +1,29 @@
+services:
+  # Service PHP/Apache
+  web:
+    build: .
+    ports:
+      - "8080:80"
+    depends_on:
+      - db
+    environment:
+      - DB_HOST=db
+      - DB_NAME=taskmanager
+      - DB_USER=root
+      - DB_PASSWORD=
+    volumes:
+      - .:/var/www/html
+
+  # Service MySQL
+  db:
+    image: mysql:8.0
+    restart: always
+    environment:
+      MYSQL_DATABASE: taskmanager
+      MYSQL_ALLOW_EMPTY_PASSWORD: "yes"
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./sql/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+
+volumes:
+  db_data:
