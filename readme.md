@@ -15,6 +15,6 @@ L'interface reprend les codes visuels des réseaux sociaux (fil d'actualité, ca
 
 ### 1. Installer le projet
 ```bash
-git clone git@github.com:VOTRE_PSEUDO/projet-gestion-taches.git
+git clone git@github.com:GalakX2/projet-gestion-taches.git
 cd projet-gestion-taches
 docker compose up -d --build
